@@ -16,11 +16,11 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Final-year B.Tech student at Vishnu Institute of Technology.
+- 🎓 Final-year B.Tech student specializing in Computer Science and Engineering (AI & ML) at Vishnu Institute of Technology.
 - 💻 Passionate about Java Full-Stack Development and Generative AI.
 - 🌱 Currently strengthening my skills in Spring Boot, React, Generative AI and System Design.
 - 🤖 Interested in integrating Artificial Intelligence into real-world applications.
-- 🚀 Passionate about building scalable, secure and intelligent software solutions.
+- 🚀 Focused on building scalable, secure and intelligent software solutions.
 - 🤝 Open to entry-level Software Development and Generative AI Engineering opportunities.
 
 ---
@@ -39,6 +39,7 @@
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logoColor=white)
 
 ### Frontend Development
@@ -53,13 +54,16 @@
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### AI & Machine Learning — Currently Exploring
+### Generative AI & Machine Learning
 
 ![Generative AI](https://img.shields.io/badge/Generative_AI-8B5CF6?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![LLMs](https://img.shields.io/badge/Large_Language_Models-412991?style=for-the-badge)
 ![NLP](https://img.shields.io/badge/Natural_Language_Processing-007ACC?style=for-the-badge)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-10A37F?style=for-the-badge)
+
+Currently exploring LLM-based application development, NLP, machine learning and intelligent software systems.
 
 ### Tools & Technologies
 
@@ -68,7 +72,14 @@
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 ![JUnit](https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
+
+### Deployment Platforms
+
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
 
 ---
 
@@ -76,28 +87,44 @@
 
 ### 🎓 [SKYPMS — Placement Management System](https://github.com/Sivakumar4304/SKYPMS)
 
-A full-stack platform designed to streamline and automate campus placement activities.
+A full-stack placement management platform designed to streamline and automate campus recruitment activities through centralized administration, secure authentication and data-driven insights.
 
 **Key Features:**
 
 - Role-based authentication and authorization
 - Placement drive and application management
 - Student eligibility verification
-- Interview scheduling and offer management
-- Email notifications and analytics dashboards
+- Company and student management
+- Interview scheduling and offer letter management
+- Automated email notifications
+- Placement analytics and interactive dashboards
 - Audit logs and automated testing
 
-**Tech Stack:** Java, Spring Boot, Spring Security, JWT, Next.js, MySQL.
+**Tech Stack:** Java, Spring Boot, Spring Security, Spring Data JPA, JWT, Next.js, MySQL, Cloudinary, JUnit and Mockito.
 
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sivakumar4304/SKYPMS)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://skypms.vercel.app)
 
 ---
 
-### 📄 [SKY-ATS — Applicant Tracking System](https://github.com/Sivakumar4304/SKY-ATS)
+### 🤖 [SKY-ATS — AI-Powered Resume Intelligence Platform](https://github.com/Sivakumar4304/SKY-ATS)
 
-A software project focused on recruitment and applicant tracking.
+A Generative AI-powered resume intelligence platform that evaluates resume compatibility with job descriptions using a three-stage LLM processing pipeline.
+
+**Key Features:**
+
+- PDF resume extraction and AI-powered parsing
+- Intelligent job description analysis
+- Three-stage LLM processing pipeline
+- AI-generated ATS compatibility scoring
+- Strengths and skill gap identification
+- Personalized resume optimization recommendations
+- Structured JSON response generation
+
+**Tech Stack:** Python, Flask, Gemini 2.5 Flash, Google GenAI SDK, PyPDF2, HTML, CSS and JavaScript.
 
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sivakumar4304/SKY-ATS)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=render&logoColor=white)](https://sky-ats.onrender.com)
 
 ---
 
@@ -138,4 +165,4 @@ A software project focused on recruitment and applicant tracking.
 
 ---
 
-<h4 align="center">Learn. Build. Improve. Repeat.</h4>
+<h4 align="center">Learn. Build. Improve. Repeat. 🚀</h4>
