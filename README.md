@@ -1,17 +1,27 @@
 
 <h1 align="center">Hi 👋, I'm Siva Kumar</h1>
 
-<h3 align="center">Java Full-Stack Developer | CSE (AI & ML) Undergraduate</h3>
+<h3 align="center">Java Full-Stack Developer | Aspiring Generative AI Engineer | CSE (AI & ML) Undergraduate</h3>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/siva-kumar-boda-463b50324/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/Sivakumar4304">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
 ---
 
 ## 👨‍💻 About Me
 
 - 🎓 Final-year B.Tech student at Vishnu Institute of Technology.
-- 💻 Passionate about Java and Full-Stack Development.
-- 🌱 Currently strengthening my skills in Spring Boot, React and System Design.
-- 🚀 Interested in building scalable and real-world applications.
-- 🤝 Open to entry-level software development opportunities.
+- 💻 Passionate about Java Full-Stack Development and Generative AI.
+- 🌱 Currently strengthening my skills in Spring Boot, React, Generative AI and System Design.
+- 🤖 Interested in integrating Artificial Intelligence into real-world applications.
+- 🚀 Passionate about building scalable, secure and intelligent software solutions.
+- 🤝 Open to entry-level Software Development and Generative AI Engineering opportunities.
 
 ---
 
@@ -29,6 +39,7 @@
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logoColor=white)
 
 ### Frontend Development
 
@@ -41,6 +52,14 @@
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### AI & Machine Learning — Currently Exploring
+
+![Generative AI](https://img.shields.io/badge/Generative_AI-8B5CF6?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/Large_Language_Models-412991?style=for-the-badge)
+![NLP](https://img.shields.io/badge/Natural_Language_Processing-007ACC?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-10A37F?style=for-the-badge)
 
 ### Tools & Technologies
 
@@ -97,16 +116,25 @@ A software project focused on recruitment and applicant tracking.
 ## 🎯 Career Interests
 
 - Java Full-Stack Development
+- Generative AI Engineering
 - Backend Engineering
+- Large Language Models (LLMs)
 - REST API Development
 - Software Architecture and System Design
-- Artificial Intelligence Integration
+- AI-Powered Application Development
 
 ---
 
 ## 🤝 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-Sivakumar4304-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sivakumar4304)
+<p align="center">
+  <a href="https://www.linkedin.com/in/siva-kumar-boda-463b50324/">
+    <img src="https://img.shields.io/badge/LinkedIn-Siva_Kumar_Boda-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/Sivakumar4304">
+    <img src="https://img.shields.io/badge/GitHub-Sivakumar4304-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
 ---
 
